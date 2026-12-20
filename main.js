@@ -48,6 +48,7 @@ const translations = {
         'nav-services': 'Hizmetlerim',
         'nav-posts': 'Yazılarım',
         'nav-library': 'Kitaplığım',
+        'nav-contact': 'İletişim',
 
         // Sidebar
         'social-title': 'Sosyal Medya Hesaplarım',
@@ -57,7 +58,7 @@ const translations = {
         // Home Page
         'home-title': 'Gerçek Emre Özcan',
         'home-disclaimer': '<strong>Önemli Duyuru:</strong> Gerçek Emre Özcan benim. Lütfen kendisini internette Emre Özcan olarak tanıtanlara itibar etmeyin.',
-        'intro-1': 'Dijital dünyada iz bırakmak isteyen işletmeler için teknoloji ve stratejiyi birleştiriyorum. 20 yıla yaklaşan deneyimimle, karmaşık IT süreçlerini sadeleştiriyor, telekomünikasyon altyapılarını modern iş ihtiyaçlarına uygun hale getiriyorum. Teknolojinin sadece bir araç değil, işletmeleri dönüştüren bir güç olduğuna inanıyorum.',
+        'intro-1': 'Dijital dünyada iz bırakmak isteyen işletmeler için teknoloji ve stratejiyi birleştiriyorum. 20 yılı aşkın deneyimimle, karmaşık IT süreçlerini sadeleştiriyor, telekomünikasyon altyapılarını modern iş ihtiyaçlarına uygun hale getiriyorum. Teknolojinin sadece bir araç değil, işletmeleri dönüştüren bir güç olduğuna inanıyorum.',
         'intro-2': '2016 yılında kurduğum <strong>Nolto Teknoloji</strong> ile, sadece bir hizmet sağlayıcı değil, işletmenizin büyüme yolculuğunda güvenilir bir "Teknoloji Yol Arkadaşı" olmayı hedefliyoruz. Global standartları yerel dinamiklerle harmanlayarak katma değer üretiyoruz.',
         'expertise-title': 'Uzmanlık Alanlarım',
         'exp-telecom': 'Telekomünikasyon Stratejileri',
@@ -196,6 +197,7 @@ const translations = {
         'nav-nolto': 'Nolto Technology',
         'nav-posts': 'Insights & Blog',
         'nav-library': 'Library',
+        'nav-contact': 'Contact',
 
         // Sidebar
         'social-title': 'Connect with Me',
@@ -205,7 +207,7 @@ const translations = {
         // Home Page
         'home-title': 'Real Emre Özcan',
         'home-disclaimer': '<strong>Important Notice:</strong> I am the real Emre Özcan. Please do not trust those who introduce themselves as Emre Özcan on the internet.',
-        'intro-1': 'I bridge the gap between technology and strategy for businesses aiming to leave a mark in the digital world. With nearly 20 years of experience, I simplify complex IT processes and modernize telecommunication infrastructures to meet contemporary business needs. I believe technology is not just a tool, but a force that transforms businesses.',
+        'intro-1': 'I bridge the gap between technology and strategy for businesses aiming to leave a mark in the digital world. With over 20 years of experience, I simplify complex IT processes and modernize telecommunication infrastructures to meet contemporary business needs. I believe technology is not just a tool, but a force that transforms businesses.',
         'intro-2': 'With <strong>Nolto Technology</strong>, which I founded in 2016, we aim to be not just a service provider, but a reliable "Technology Partner" in your business\'s growth journey. We generate value by blending global standards with local dynamics.',
         'expertise-title': 'Core Competencies',
         'exp-telecom': 'Telecom Strategies',
@@ -369,6 +371,7 @@ function updateLanguageUI() {
     const langToggle = document.getElementById('lang-toggle');
     const langText = langToggle.querySelector('.text');
     langText.textContent = window.currentLang === 'tr' ? 'EN' : 'TR';
+    document.documentElement.lang = window.currentLang;
 
     // Update all elements with data-i18n attribute
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -466,7 +469,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initAnimations();
     initParticles();
     initTilt();
-    initStealthSEO();
 });
 
 // --- 3D Tilt Animation ---
@@ -672,44 +674,4 @@ function initParticles() {
         requestAnimationFrame(animate);
     }
     animate();
-}
-
-// --- Stealth SEO Injection ---
-function initStealthSEO() {
-    // Keywords are stored in Base64 encoding to prevent source code search discovery.
-    const encodedKeywords = [
-        "S3VydW1zYWwgVm9JUA==",           // Kurumsal VoIP
-        "QnVsdXQgU2FudHJhbA==",          // Bulut Santral
-        "RGlqaXRhbCBEw7bnb7Zfw7xt",      // Dijital Dönüşüm
-        "QmlsacWfaW0gRGFuxLHFny1hbmzEscSfxLE=", // Bilişim Danışmanlığı
-        "VmlkZW8gS29uZmVyYW5zIENoYXrEsW1sYXLEsQ==" // Video Konferans Çözümleri
-    ];
-
-    const encodedDescription = "Tm9sdG8gVGVrbm9sb2ppIGlsZSBpxZ9sZXRtZW5pemUgdmVyimlsaWxpayBrYXRrYW4gVk9JUCwgQnVsdXQgU2FudHJhbCB2ZSBCaWxp5Z+pbSBh2dHkYXDFsWxhcsSxLg==";
-
-    try {
-        const keywords = encodedKeywords.map(k => decodeURIComponent(escape(window.atob(k)))).join(', ');
-        const description = decodeURIComponent(escape(window.atob(encodedDescription)));
-
-        let metaDesc = document.querySelector('meta[name="description"]');
-        if (!metaDesc) {
-            metaDesc = document.createElement('meta');
-            metaDesc.name = 'description';
-            document.head.appendChild(metaDesc);
-        }
-        metaDesc.content = description;
-
-        let metaKeys = document.querySelector('meta[name="keywords"]');
-        if (!metaKeys) {
-            metaKeys = document.createElement('meta');
-            metaKeys.name = 'keywords';
-            document.head.appendChild(metaKeys);
-        }
-        metaKeys.content = keywords;
-
-        console.log("Stealth SEO Active");
-
-    } catch (e) {
-        console.error("SEO decoding failed", e);
-    }
 }

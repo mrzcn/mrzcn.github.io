@@ -8,23 +8,77 @@
         content="Emre Özcan - Hizmetlerim: IT Danışmanlığı, Telekomünikasyon, Yönetim Danışmanlığı.">
     <title>Hizmetlerim | Emre Özcan</title>
     <link rel="canonical" href="https://mrzcn.github.io/hizmetler.html">
-
     <!-- Open Graph -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emre Özcan">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://mrzcn.github.io/hizmetler.html">
     <meta property="og:title" content="Hizmetlerim - Emre Özcan">
-    <meta property="og:description" content="IT Danışmanlığı, Telekomünikasyon ve Yönetim Danışmanlığı Hizmetlerim.">
-    <meta property="og:image" content="https://mrzcn.github.io/profile.png">
+    <meta property="og:description" content="Emre Özcan - Hizmetlerim: IT Danışmanlığı, Telekomünikasyon, Yönetim Danışmanlığı.">
+    <meta property="og:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Emre Özcan">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@emreo__">
+    <meta name="twitter:title" content="Hizmetlerim - Emre Özcan">
+    <meta name="twitter:description" content="Emre Özcan - Hizmetlerim: IT Danışmanlığı, Telekomünikasyon, Yönetim Danışmanlığı.">
+    <meta name="twitter:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta name="twitter:image:alt" content="Emre Özcan">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css?v=1.5">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js"></script>
+    <script src="lucide.min.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "url": "https://mrzcn.github.io/hizmetler.html",
+          "name": "Hizmetlerim | Emre Özcan",
+          "inLanguage": "tr-TR",
+          "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "url": "https://mrzcn.github.io/hizmet-it-danismanligi.html",
+                "name": "IT Danışmanlığı"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "url": "https://mrzcn.github.io/hizmet-telekomunikasyon.html",
+                "name": "Telekomünikasyon"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "url": "https://mrzcn.github.io/hizmet-yonetim-danismanligi.html",
+                "name": "Yönetim Danışmanlığı"
+              }
+            ]
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -34,7 +88,7 @@
         <aside class="sidebar">
             <div class="sidebar-content">
                 <div class="profile-photo">
-                    <img src="profile.png" alt="Emre Özcan" loading="eager">
+                    <img src="profile-300.webp" alt="Emre Özcan" width="150" height="150" loading="eager" fetchpriority="high">
                 </div>
 
                 <!-- Name -->
@@ -58,11 +112,12 @@
                         <li><a href="nolto.html" class="nav-link-nolto" data-i18n="nav-nolto">Nolto Teknoloji</a></li>
                         <li><a href="yazilar.html" class="nav-link-posts" data-i18n="nav-posts">Yazılarım</a></li>
                         <li><a href="kitaplik.html" class="nav-link-library" data-i18n="nav-library">Kitaplığım</a></li>
+                        <li><a href="iletisim.html" class="nav-link-contact" data-i18n="nav-contact">İletişim</a></li>
                     </ul>
                 </nav>
 
                 <!-- Social Media Title -->
-                <h3 class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</h3>
+                <p class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</p>
 
                 <!-- Social Links (Grid) -->
                 <div class="sidebar-social">
@@ -165,9 +220,9 @@
         </main>
     </div>
 
-    <script src="main.js?v=1.1"></script>
+    <script src="main.js?v=1.2" defer></script>
     <script>
-        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>
 </body>
 
