@@ -13,12 +13,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="icon" href="/favicon.png" type="image/png">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.4">
+    <link rel="stylesheet" href="/style.css?v=1.5">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js"></script>
+    <script src="/lucide.min.js" defer></script>
 
     <style>
         .error-page {
@@ -80,7 +80,7 @@
         <aside class="sidebar">
             <div class="sidebar-content">
                 <div class="profile-photo">
-                    <img src="profile.png" alt="Emre Özcan" loading="eager">
+                    <img src="/profile-300.webp" alt="Emre Özcan" width="150" height="150" loading="eager" fetchpriority="high">
                 </div>
 
                 <!-- Name -->
@@ -90,19 +90,20 @@
                 <!-- Navigation Menu -->
                 <nav class="sidebar-nav">
                     <ul>
-                        <li><a href="index.html" class="nav-link-home" data-i18n="nav-home">Gerçek Emre Özcan</a></li>
-                        <li><a href="about.html" class="nav-link-about" data-i18n="nav-about">Kariyer Yolculuğum</a>
+                        <li><a href="/index.html" class="nav-link-home" data-i18n="nav-home">Gerçek Emre Özcan</a></li>
+                        <li><a href="/about.html" class="nav-link-about" data-i18n="nav-about">Kariyer Yolculuğum</a>
                         </li>
-                        <li><a href="hizmetler.html" class="nav-link-services" data-i18n="nav-services">Hizmetlerim</a>
+                        <li><a href="/hizmetler.html" class="nav-link-services" data-i18n="nav-services">Hizmetlerim</a>
                         </li>
-                        <li><a href="nolto.html" class="nav-link-nolto" data-i18n="nav-nolto">Nolto Teknoloji</a></li>
-                        <li><a href="yazilar.html" class="nav-link-posts" data-i18n="nav-posts">Yazılarım</a></li>
-                        <li><a href="kitaplik.html" class="nav-link-library" data-i18n="nav-library">Kitaplığım</a></li>
+                        <li><a href="/nolto.html" class="nav-link-nolto" data-i18n="nav-nolto">Nolto Teknoloji</a></li>
+                        <li><a href="/yazilar.html" class="nav-link-posts" data-i18n="nav-posts">Yazılarım</a></li>
+                        <li><a href="/kitaplik.html" class="nav-link-library" data-i18n="nav-library">Kitaplığım</a></li>
+                        <li><a href="/iletisim.html" class="nav-link-contact" data-i18n="nav-contact">İletişim</a></li>
                     </ul>
                 </nav>
 
                 <!-- Social Media Title -->
-                <h3 class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</h3>
+                <p class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</p>
 
                 <!-- Social Links (Grid) -->
                 <div class="sidebar-social">
@@ -153,22 +154,19 @@
         <main class="main-content">
             <div class="error-page">
                 <div class="error-code">404</div>
-                <h1 class="error-title" data-i18n="error-title">Sayfa Bulunamadı</h1>
-                <p class="error-description" data-i18n="error-desc">
-                    Aradığınız sayfa taşınmış, silinmiş veya hiç var olmamış olabilir. Ana sayfaya dönerek devam
-                    edebilirsiniz.
-                </p>
-                <a href="index.html" class="back-home">
+                <h1 class="error-title" data-i18n="error-title">Sayfa Kayboldu</h1>
+                <p class="error-description" data-i18n="error-desc">Bazen dijital dünyada kaybolmak, yeni yollar keşfetmek için bir fırsattır. Ancak şu an aradığınız sayfa burada değil.</p>
+                <a href="/index.html" class="back-home">
                     <i data-lucide="home" style="width: 18px;"></i>
-                    <span data-i18n="error-back">Ana Sayfaya Dön</span>
+                    <span data-i18n="error-back">Güvenli Limana (Ana Sayfa) Dön</span>
                 </a>
             </div>
         </main>
     </div>
 
-    <script src="main.js?v=1.1"></script>
+    <script src="/main.js?v=1.2" defer></script>
     <script>
-        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>
 </body>
 

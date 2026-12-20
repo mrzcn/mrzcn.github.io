@@ -17,7 +17,7 @@
 
 ## 👨‍💻 Hakkımda
 
-Bilişim ve telekomünikasyon sektörlerinde **20 yıla yaklaşan** deneyime sahibim. Bu süre zarfında teknolojinin dönüştürücü gücüne tanıklık etme ve bu sürece katkı sağlama fırsatım oldu.
+Bilişim ve telekomünikasyon sektörlerinde **20 yılı aşkın** deneyime sahibim. Bu süre zarfında teknolojinin dönüştürücü gücüne tanıklık etme ve bu sürece katkı sağlama fırsatım oldu.
 
 **2016** yılında edindiğim tecrübeleri kurumsal bir çatı altında birleştirmek amacıyla **[Nolto Teknoloji](https://nolto.com)**'yi kurdum. Bugün ekibimle birlikte sektörde değer katan çalışmalar yapmaya gayret ediyoruz.
 

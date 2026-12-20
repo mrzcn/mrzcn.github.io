@@ -169,6 +169,7 @@ a:hover {
 
 .sidebar-content {
   padding: 1.5rem var(--spacing-lg);
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -179,6 +180,7 @@ a:hover {
 .profile-photo {
   width: 150px;
   height: 150px;
+  flex-shrink: 0;
   border-radius: 50%;
   overflow: hidden;
   margin-bottom: var(--spacing-lg);
@@ -271,6 +273,7 @@ a:hover {
 /* === Sidebar Social === */
 .social-title {
   font-size: 0.75rem;
+  line-height: 1.2;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: rgba(255, 255, 255, 0.5);
@@ -394,6 +397,8 @@ a:hover {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  /* Uzun icerikte ustun kirpilmamasi icin (destekleyen tarayicilarda) */
+  justify-content: safe center;
   overflow-y: auto;
 }
 

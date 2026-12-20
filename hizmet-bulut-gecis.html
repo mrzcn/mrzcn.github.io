@@ -7,24 +7,44 @@
     <meta name="description"
         content="Mevcut sistemlerin bulut ortamına taşınması, hibrit altyapı tasarımı ve bulut maliyet optimizasyonu konusunda uzman bulut geçiş danışmanlığı.">
     <title>Bulut Geçiş Danışmanlığı - Emre Özcan</title>
+    <link rel="canonical" href="https://mrzcn.github.io/hizmet-bulut-gecis.html">
+    <meta name="robots" content="noindex, follow">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emre Özcan">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://mrzcn.github.io/hizmet-bulut-gecis.html">
+    <meta property="og:title" content="Bulut Geçiş Danışmanlığı - Emre Özcan">
+    <meta property="og:description" content="Mevcut sistemlerin bulut ortamına taşınması, hibrit altyapı tasarımı ve bulut maliyet optimizasyonu konusunda uzman bulut geçiş danışmanlığı.">
+    <meta property="og:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Emre Özcan">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@emreo__">
+    <meta name="twitter:title" content="Bulut Geçiş Danışmanlığı - Emre Özcan">
+    <meta name="twitter:description" content="Mevcut sistemlerin bulut ortamına taşınması, hibrit altyapı tasarımı ve bulut maliyet optimizasyonu konusunda uzman bulut geçiş danışmanlığı.">
+    <meta name="twitter:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta name="twitter:image:alt" content="Emre Özcan">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Bulut Geçiş Danışmanlığı - Emre Özcan">
-    <meta property="og:description" content="Fiziksel sunuculardan bulut mimarisine güvenli geçiş süreçleri.">
-    <meta property="og:image" content="https://mrzcn.github.io/profile.png">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.4">
+    <link rel="stylesheet" href="style.css?v=1.5">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js"></script>
+    <script src="lucide.min.js" defer></script>
 </head>
 
 <body>
@@ -33,7 +53,7 @@
         <aside class="sidebar">
             <div class="sidebar-content">
                 <div class="profile-photo">
-                    <img src="profile.png" alt="Emre Özcan" loading="eager">
+                    <img src="profile-300.webp" alt="Emre Özcan" width="150" height="150" loading="eager" fetchpriority="high">
                 </div>
 
                 <!-- Name -->
@@ -58,11 +78,12 @@
                         <li><a href="nolto.html" class="nav-link-nolto" data-i18n="nav-nolto">Nolto Teknoloji</a></li>
                         <li><a href="yazilar.html" class="nav-link-posts" data-i18n="nav-posts">Yazılarım</a></li>
                         <li><a href="kitaplik.html" class="nav-link-library" data-i18n="nav-library">Kitaplığım</a></li>
+                        <li><a href="iletisim.html" class="nav-link-contact" data-i18n="nav-contact">İletişim</a></li>
                     </ul>
                 </nav>
 
                 <!-- Social Media Title -->
-                <h3 class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</h3>
+                <p class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</p>
 
                 <!-- Social Links (Grid) -->
                 <div class="sidebar-social">
@@ -130,9 +151,9 @@
         </main>
     </div>
 
-    <script src="main.js?v=1.1"></script>
+    <script src="main.js?v=1.2" defer></script>
     <script>
-        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>
 </body>
 

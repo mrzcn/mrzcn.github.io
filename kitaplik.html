@@ -7,24 +7,62 @@
     <meta name="description" content="Emre Özcan'ın kişisel kitaplığı ve ufkunu açan kitap önerileri.">
     <title>Kitaplığım | Emre Özcan</title>
     <link rel="canonical" href="https://mrzcn.github.io/kitaplik.html">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emre Özcan">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:url" content="https://mrzcn.github.io/kitaplik.html">
+    <meta property="og:title" content="Kitaplığım - Emre Özcan">
+    <meta property="og:description" content="Emre Özcan'ın kişisel kitaplığı ve ufkunu açan kitap önerileri.">
+    <meta property="og:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Emre Özcan">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@emreo__">
+    <meta name="twitter:title" content="Kitaplığım - Emre Özcan">
+    <meta name="twitter:description" content="Emre Özcan'ın kişisel kitaplığı ve ufkunu açan kitap önerileri.">
+    <meta name="twitter:image" content="https://mrzcn.github.io/profile.jpg">
+    <meta name="twitter:image:alt" content="Emre Özcan">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Kitaplığım - Emre Özcan">
-    <meta property="og:description" content="Emre Özcan'ın kişisel kitaplığı ve önerileri.">
-    <meta property="og:image" content="https://mrzcn.github.io/profile.png">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.4">
+    <link rel="stylesheet" href="style.css?v=1.5">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js"></script>
+    <script src="lucide.min.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "url": "https://mrzcn.github.io/kitaplik.html",
+          "name": "Kitaplığım | Emre Özcan",
+          "description": "Emre Özcan'ın kişisel kitaplığı ve ufkunu açan kitap önerileri.",
+          "inLanguage": "tr-TR",
+          "author": {
+            "@type": "Person",
+            "@id": "https://mrzcn.github.io/#person",
+            "name": "Emre Özcan",
+            "url": "https://mrzcn.github.io/"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -33,7 +71,7 @@
         <aside class="sidebar">
             <div class="sidebar-content">
                 <div class="profile-photo">
-                    <img src="profile.png" alt="Emre Özcan" loading="eager">
+                    <img src="profile-300.webp" alt="Emre Özcan" width="150" height="150" loading="eager" fetchpriority="high">
                 </div>
 
                 <!-- Name -->
@@ -57,11 +95,12 @@
                         <li><a href="nolto.html" class="nav-link-nolto" data-i18n="nav-nolto">Nolto Teknoloji</a></li>
                         <li><a href="yazilar.html" class="nav-link-posts" data-i18n="nav-posts">Yazılarım</a></li>
                         <li><a href="kitaplik.html" class="nav-link-library" data-i18n="nav-library">Kitaplığım</a></li>
+                        <li><a href="iletisim.html" class="nav-link-contact" data-i18n="nav-contact">İletişim</a></li>
                     </ul>
                 </nav>
 
                 <!-- Social Media Title -->
-                <h3 class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</h3>
+                <p class="social-title" data-i18n="social-title">Sosyal Medya Hesaplarım</p>
 
                 <!-- Social Links (Grid) -->
                 <div class="sidebar-social">
@@ -112,10 +151,7 @@
         <main class="main-content">
             <div class="content-wrapper about-page">
                 <h1 data-i18n="library-title">Kitaplığım</h1>
-                <p class="intro-text" data-i18n="library-intro">
-                    Zihnimi besleyen, vizyonumu genişleten ve iş yapış biçimimi şekillendiren kitaplar. Her biri farklı
-                    bir pencere açıyor.
-                </p>
+                <p class="intro-text" data-i18n="library-intro">Zihnimi besleyen, bakış açımı değiştiren ve beni bugünkü ben yapan kitaplardan seçkiler. Okumak, en iyi mentorluktur.</p>
 
                 <div class="book-grid mt-4"
                     style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
@@ -127,9 +163,7 @@
                         </h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book1-author">Eric Ries</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book1-desc">Girişimcilik ve ürün geliştirme
-                            süreçlerinde israfı önlemek ve
-                            hız kazanmak üzerine başucu kitabım.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book1-desc">Belirsizlik ortamında nasıl sürdürülebilir bir iş modeli kurulur? Girişimcilikte deneme-yanılma maliyetini düşürmenin bilimsel yaklaşımı.</p>
                     </div>
 
                     <!-- Book Card 2 -->
@@ -139,9 +173,7 @@
                             Yavaş Düşünme</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book2-author">Daniel Kahneman</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book2-desc">İnsan beyninin karar verme
-                            mekanizmalarını ve bilişsel
-                            hatalarımızı derinlemesine anlamamı sağladı.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book2-desc">Kararlarımızı yöneten iki sistem. Neden hata yaparız ve mantıksız kararlar alırız? Davranışsal iktisadın başyapıtı.</p>
                     </div>
 
                     <!-- Book Card 3 -->
@@ -151,9 +183,7 @@
                             Bire (Zero to One)</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book3-author">Peter Thiel</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book3-desc">Yeni şeyler yaratmak ve tekel inşa
-                            etmenin önemine dair vizyoner
-                            bir bakış açısı sunuyor.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book3-desc">Rekabet etmek yerine tekel oluşturmak. Geleceği inşa etmek için dikey ilerlemenin (teknoloji) önemi üzerine provokatif bir manifesto.</p>
                     </div>
 
                     <!-- Book Card 4 -->
@@ -165,9 +195,7 @@
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book4-author">Stephen R. Covey
                         </p>
-                        <p style="font-size: 0.875rem;" data-i18n="book4-desc">Sadece iş dünyasında değil, hayatta da
-                            karakter gelişimi ve
-                            disiplin üzerine klasik bir rehber.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book4-desc">Kişisel liderlikten kişilerarası liderliğe geçiş. Karakter etiği ve prensip merkezli yaşam üzerine zamansız bir rehber.</p>
                     </div>
 
                     <!-- Book Card 5 -->
@@ -177,8 +205,7 @@
                             Çalışma (Deep Work)</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book5-author">Cal Newport</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book5-desc">Dikkat dağıtıcı dünyada odaklanarak
-                            çalışmanın ve değerli iş üretmenin kurallarını öğreten kitap.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book5-desc">Dikkat ekonomisinde odaklanma süper gücü. Sığ işlerden sıyrılıp, bilişsel sınırlarınızı zorlayarak değer üretmenin yolları.</p>
                     </div>
 
                     <!-- Book Card 6 -->
@@ -188,8 +215,7 @@
                             Alışkanlıklar</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book6-author">James Clear</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book6-desc">Küçük değişikliklerin nasıl büyük
-                            sonuçlar yaratabileceğini gösteren pratik bir alışkanlık rehberi.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book6-desc">%1 iyileşmenin bileşik etkisi. Sistem odaklı bir yaklaşımla iyi alışkanlıklar edinme ve kötüleri bırakma sanatı.</p>
                     </div>
 
                     <!-- Book Card 7 -->
@@ -199,8 +225,7 @@
                             Mükemmel'e (Good to Great)</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book7-author">Jim Collins</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book7-desc">Şirketlerin sıradanlıktan mükemmelliğe
-                            nasıl geçtiğini araştıran kapsamlı bir yönetim klasiği.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book7-desc">Neden bazı şirketler sıçrama yaparken diğerleri yapamaz? Disiplinli insanlar, disiplinli düşünce ve disiplinli eylem.</p>
                     </div>
 
                     <!-- Book Card 8 -->
@@ -210,8 +235,7 @@
                             İnsan Türünün Kısa Tarihi</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book8-author">Yuval Noah Harari</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book8-desc">İnsanlık tarihine farklı bir
-                            perspektiften bakarak iş dünyasındaki büyük resmi görmeme yardımcı oldu.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book8-desc">Biyolojiden tarihe, ekonomiden mutluluğa insanlığın serüveni. Bugünümüzü anlamak için geçmişe devasa bir bakış.</p>
                     </div>
 
                     <!-- Book Card 9 -->
@@ -221,28 +245,25 @@
                             İşi Yeniden Keşfet</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book9-author">Jason Fried & DHH</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book9-desc">Geleneksel iş yapma biçimlerini
-                            sorgulayan, pratik ve yenilikçi yaklaşımlar sunan bir manifesto.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book9-desc">Büyümek zorunda değilsiniz. Toplantılar zehirlidir. Planlama tahmindir. İş dünyasının klişelerine meydan okuyan pratik öğütler.</p>
                     </div>
 
                     <!-- Book Card 10 -->
                     <div
                         style="background: var(--bg-gray); padding: 1.5rem; border-radius: 1.25rem; display: flex; flex-direction: column;">
-                        <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;" data-i18n="book10-title">
-                            Bağlantılar (The Tipping Point)</h4>
+                        <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;" data-i18n="book10-title">Kıvılcım Anı (The Tipping Point)</h4>
                         <p style="font-size: 0.8rem; color: var(--text-light); margin-bottom: 1rem;"
                             data-i18n="book10-author">Malcolm Gladwell</p>
-                        <p style="font-size: 0.875rem;" data-i18n="book10-desc">Fikirlerin, ürünlerin ve davranışların
-                            nasıl viral hale geldiğini anlatan etkileyici bir analiz.</p>
+                        <p style="font-size: 0.875rem;" data-i18n="book10-desc">Küçük değişimlerin büyük salgınlara dönüşmesi. Fikirler nasıl yayılır ve trendler nasıl oluşur?</p>
                     </div>
                 </div>
             </div>
         </main>
     </div>
 
-    <script src="main.js?v=1.1"></script>
+    <script src="main.js?v=1.2" defer></script>
     <script>
-        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>
 </body>
 
