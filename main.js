@@ -94,6 +94,74 @@ const translations = {
 
         'service-management-detail-title': 'Yönetim Danışmanlığı',
         'service-management-detail-desc': 'Büyüme sancıları çeken veya verimliliğini artırmak isteyen işletmelere dışarıdan bir göz değil, içeriden bir ortak gibi yaklaşıyoruz. Organizasyonel körlüğü ortadan kaldırarak iş süreçlerinizi yalınlaştırıyor, karar alma mekanizmalarınızı veri odaklı hale getiriyoruz. Kurumsallaşma adımları, performans yönetimi ve dijital kültürün şirketinize adaptasyonu konularında, teorik değil, sahada test edilmiş pratik çözümler sunuyoruz.',
+        'svc-it-for-title': "Kimler İçin?",
+        'svc-it-for-1': "BT ekibi olmayan ya da tek kişilik BT ekibiyle büyümeye çalışan KOBİ'ler",
+        'svc-it-for-2': "Altyapısı yıllar içinde parça parça büyümüş ve belgelenmemiş şirketler",
+        'svc-it-for-3': "Bulut, yedekleme veya güvenlik yatırımından önce bağımsız bir ikinci görüş isteyen yöneticiler",
+        'svc-it-for-4': "Ofis taşıma, yeni şube açma ya da birleşme sürecindeki işletmeler",
+        'svc-it-offer-title': "Neler Sunuyoruz?",
+        'svc-it-offer-1': "Altyapı denetimi: ağ, sunucu, lisans, yedekleme ve erişim yetkileri",
+        'svc-it-offer-2': "Siber güvenlik temel kontrolleri ve çalışan farkındalığı",
+        'svc-it-offer-3': "Yedekleme ve felaket kurtarma planı",
+        'svc-it-offer-4': "Bulut ve hibrit geçiş planlaması",
+        'svc-it-offer-5': "Tedarikçi ve teklif değerlendirmesi",
+        'svc-it-process-title': "Nasıl Çalışıyoruz?",
+        'svc-it-process-1': "<strong>Tanışma görüşmesi:</strong> İhtiyacınızı ve önceliklerinizi dinliyoruz.",
+        'svc-it-process-2': "<strong>Analiz:</strong> Mevcut altyapıyı yerinde ya da uzaktan inceliyor, riskleri listeliyoruz.",
+        'svc-it-process-3': "<strong>Yol haritası:</strong> Önceliklendirilmiş, bütçesi ve takvimi belli bir plan sunuyoruz.",
+        'svc-it-process-4': "<strong>Uygulama ve takip:</strong> Kurulumu yönetiyor ya da ekibinize eşlik ediyor, sonuçları birlikte ölçüyoruz.",
+        'svc-it-faq-title': "Sık Sorulan Sorular",
+        'svc-it-faq-1-q': "Altyapı denetiminde neler inceleniyor?",
+        'svc-it-faq-1-a': "Ağ yapısı, sunucular, lisanslar, yedekleme düzeni ve kullanıcı erişim yetkileri inceleniyor. Sonunda riskleri önem sırasına göre gösteren bir rapor ortaya çıkıyor.",
+        'svc-it-faq-2-q': "Bulut geçişi her şirket için doğru mu?",
+        'svc-it-faq-2-a': "Her zaman değil. Uygulamaların yapısı, internet altyapısı, maliyet ve veri saklama gereksinimleri birlikte değerlendirildiğinde bazı sistemler için hibrit bir yapı daha uygun olabiliyor.",
+        'svc-cta': "Bu konuda konuşmak isterseniz <a href=\"iletisim.html\">İletişim</a> sayfasından bana ulaşabilirsiniz.",
+        'svc-telecom-for-title': "Kimler İçin?",
+        'svc-telecom-for-1': "Eski santralini IP tabanlı bir sisteme taşımak isteyen şirketler",
+        'svc-telecom-for-2': "Birden fazla şubeyi ve uzaktan çalışan ekipleri tek bir santralde toplamak isteyenler",
+        'svc-telecom-for-3': "Çağrı merkezi kuracak ya da mevcut çağrı merkezini büyütecek işletmeler",
+        'svc-telecom-for-4': "Toplantı odalarını hibrit çalışmaya uygun hale getirmek isteyenler",
+        'svc-telecom-offer-title': "Neler Sunuyoruz?",
+        'svc-telecom-offer-1': "IP santral ve bulut santral seçimi, kurulum planı",
+        'svc-telecom-offer-2': "SIP hattı ve numara taşıma süreçleri",
+        'svc-telecom-offer-3': "Çağrı merkezi kurgusu: karşılama menüsü, sıra yönetimi, kayıt, raporlama ve CRM entegrasyonu",
+        'svc-telecom-offer-4': "Logitech, Yealink, Poly gibi üreticilerin çözümleriyle video konferans ve toplantı odası tasarımı",
+        'svc-telecom-offer-5': "Ses kalitesi için ağ hazırlığı kontrolleri",
+        'svc-telecom-process-title': "Nasıl Çalışıyoruz?",
+        'svc-telecom-process-1': "<strong>Keşif:</strong> Mevcut hatlarınızı, dahili sayınızı ve çağrı hacminizi çıkarıyoruz.",
+        'svc-telecom-process-2': "<strong>Tasarım:</strong> Santral mimarisini, hat ve cihaz listesini hazırlıyoruz.",
+        'svc-telecom-process-3': "<strong>Geçiş planı:</strong> Numara taşıma takvimini ve kullanıcı eğitimini planlıyor, kesintiyi en aza indiriyoruz.",
+        'svc-telecom-process-4': "<strong>Devreye alma ve destek:</strong> Sistemi devreye alıyor, ilk haftalarda ince ayarları birlikte yapıyoruz.",
+        'svc-telecom-faq-title': "Sık Sorulan Sorular",
+        'svc-telecom-faq-1-q': "Mevcut telefon numaralarımızı koruyabilir miyiz?",
+        'svc-telecom-faq-1-a': "Evet. Numara taşıma ile mevcut numaralar genellikle korunuyor. Süreç operatörünüze göre planlanıyor.",
+        'svc-telecom-faq-2-q': "Bulut santral mı, şirket içi IP santral mı?",
+        'svc-telecom-faq-2-a': "Ekip büyüklüğü, şube sayısı, internet altyapısı ve kayıtların nerede saklanması gerektiği belirleyici oluyor. İki seçeneğin karşılaştırmasını analiz aşamasında sunuyoruz.",
+        'svc-telecom-faq-3-q': "Geçiş sırasında telefonlar kesilir mi?",
+        'svc-telecom-faq-3-a': "Planlı bir geçişte kesinti genellikle mesai dışına alınan kısa bir zaman aralığıyla sınırlı kalıyor.",
+        'svc-telecom-faq-4-q': "Uzaktan çalışanlar aynı santrali kullanabilir mi?",
+        'svc-telecom-faq-4-a': "Evet. Bilgisayar ve cep telefonu uygulamalarıyla kendi dahili numaralarından arama yapıp çağrı karşılayabiliyorlar.",
+        'svc-management-for-title': "Kimler İçin?",
+        'svc-management-for-1': "Kurucusu her karara dahil olmak zorunda kalan, büyüyen şirketler",
+        'svc-management-for-2': "Süreçleri kişilere bağlı kalmış, kurumsallaşmak isteyen aile şirketleri",
+        'svc-management-for-3': "Satış, operasyon ve destek ekipleri arasında kopukluk yaşayan işletmeler",
+        'svc-management-for-4': "Teknoloji yatırımlarını iş sonuçlarına bağlamakta zorlanan yöneticiler",
+        'svc-management-offer-title': "Neler Sunuyoruz?",
+        'svc-management-offer-1': "Organizasyon yapısı, rol ve yetki tanımları",
+        'svc-management-offer-2': "Süreç haritalama ve sadeleştirme",
+        'svc-management-offer-3': "Performans göstergeleri ve raporlama düzeni",
+        'svc-management-offer-4': "CRM, proje yönetimi ve iletişim araçlarının süreçlere uyarlanması",
+        'svc-management-offer-5': "Değişim yönetimi ve ekip uyumu",
+        'svc-management-process-title': "Nasıl Çalışıyoruz?",
+        'svc-management-process-1': "<strong>Tanışma görüşmesi:</strong> Hedeflerinizi ve sizi en çok zorlayan konuları konuşuyoruz.",
+        'svc-management-process-2': "<strong>Mevcut durum analizi:</strong> Görüşmeler, süreç gözlemi ve verilerle resmin tamamını çıkarıyoruz.",
+        'svc-management-process-3': "<strong>Eylem planı:</strong> Hızlı kazanımları ve uzun vadeli adımları önceliklendiriyoruz.",
+        'svc-management-process-4': "<strong>Uygulama eşliği:</strong> Düzenli gözden geçirmelerle planın hayata geçmesine eşlik ediyoruz.",
+        'svc-management-faq-title': "Sık Sorulan Sorular",
+        'svc-management-faq-1-q': "Kararları siz mi alıyorsunuz?",
+        'svc-management-faq-1-a': "Hayır. Planı sizinle birlikte hazırlıyoruz, uygulamada ekibinize eşlik ediyoruz; kararlar her zaman sizde kalıyor.",
+        'svc-management-faq-2-q': "Nereden başlamalıyız?",
+        'svc-management-faq-2-a': "Genellikle en çok zaman ve kaynak kaybettiren bir iki süreçten başlamak en hızlı sonucu veriyor. İlk görüşmede bunları birlikte belirliyoruz.",
 
         // Nolto Page
         'nolto-title': 'Nolto: Tutkudan Doğan Bir Girişim',
@@ -243,6 +311,74 @@ const translations = {
 
         'service-management-detail-title': 'Management Consulting',
         'service-management-detail-desc': 'We approach businesses experiencing growing pains or wanting to increase efficiency not as an outsider, but as an insider partner. By eliminating organizational blindness, we lean your business processes and make your decision-making mechanisms data-driven. We offer practical solutions tested in the field, not just theory, on institutionalization steps, performance management, and adaptation of digital culture to your company.',
+        'svc-it-for-title': "Who Is It For?",
+        'svc-it-for-1': "SMEs growing without an IT team, or with a one-person IT team",
+        'svc-it-for-2': "Companies whose infrastructure grew piece by piece over the years without documentation",
+        'svc-it-for-3': "Managers who want an independent second opinion before investing in cloud, backup or security",
+        'svc-it-for-4': "Businesses moving offices, opening a new branch or going through a merger",
+        'svc-it-offer-title': "What We Offer",
+        'svc-it-offer-1': "Infrastructure audit: network, servers, licences, backups and access rights",
+        'svc-it-offer-2': "Baseline cybersecurity controls and employee awareness",
+        'svc-it-offer-3': "Backup and disaster recovery planning",
+        'svc-it-offer-4': "Cloud and hybrid migration planning",
+        'svc-it-offer-5': "Vendor and proposal evaluation",
+        'svc-it-process-title': "How We Work",
+        'svc-it-process-1': "<strong>Introductory call:</strong> We listen to your needs and priorities.",
+        'svc-it-process-2': "<strong>Analysis:</strong> We review your current infrastructure on site or remotely and list the risks.",
+        'svc-it-process-3': "<strong>Roadmap:</strong> We deliver a prioritised plan with a clear budget and timeline.",
+        'svc-it-process-4': "<strong>Implementation and follow-up:</strong> We manage the rollout or support your team, and we measure the results together.",
+        'svc-it-faq-title': "Frequently Asked Questions",
+        'svc-it-faq-1-q': "What does an infrastructure audit cover?",
+        'svc-it-faq-1-a': "The network, servers, licences, backup setup and user access rights are reviewed. The result is a report that ranks the risks by importance.",
+        'svc-it-faq-2-q': "Is moving to the cloud right for every company?",
+        'svc-it-faq-2-a': "Not always. Once applications, internet connectivity, cost and data retention requirements are weighed together, a hybrid setup can be a better fit for some systems.",
+        'svc-cta': "If you would like to talk about this, you can reach me via the <a href=\"iletisim.html\">Contact</a> page.",
+        'svc-telecom-for-title': "Who Is It For?",
+        'svc-telecom-for-1': "Companies that want to move their old phone system to an IP-based one",
+        'svc-telecom-for-2': "Organisations that want to bring several branches and remote teams onto a single phone system",
+        'svc-telecom-for-3': "Businesses setting up a call center or scaling an existing one",
+        'svc-telecom-for-4': "Teams that want meeting rooms ready for hybrid work",
+        'svc-telecom-offer-title': "What We Offer",
+        'svc-telecom-offer-1': "IP PBX and cloud PBX selection and deployment planning",
+        'svc-telecom-offer-2': "SIP trunks and number porting",
+        'svc-telecom-offer-3': "Call center design: IVR, queue management, recording, reporting and CRM integration",
+        'svc-telecom-offer-4': "Video conferencing and meeting room design with solutions from vendors such as Logitech, Yealink and Poly",
+        'svc-telecom-offer-5': "Network readiness checks for call quality",
+        'svc-telecom-process-title': "How We Work",
+        'svc-telecom-process-1': "<strong>Discovery:</strong> We map your current lines, extensions and call volume.",
+        'svc-telecom-process-2': "<strong>Design:</strong> We prepare the phone system architecture and the line and device list.",
+        'svc-telecom-process-3': "<strong>Migration plan:</strong> We schedule number porting and user training to keep downtime to a minimum.",
+        'svc-telecom-process-4': "<strong>Go-live and support:</strong> We bring the system live and fine-tune it together during the first weeks.",
+        'svc-telecom-faq-title': "Frequently Asked Questions",
+        'svc-telecom-faq-1-q': "Can we keep our existing phone numbers?",
+        'svc-telecom-faq-1-a': "Yes. Existing numbers can usually be kept through number porting, planned around your carrier.",
+        'svc-telecom-faq-2-q': "Cloud PBX or on-premises IP PBX?",
+        'svc-telecom-faq-2-a': "Team size, number of branches, internet connectivity and where recordings must be stored are the deciding factors. We present a comparison of both options during the analysis.",
+        'svc-telecom-faq-3-q': "Will the phones go down during the migration?",
+        'svc-telecom-faq-3-a': "In a planned migration, downtime is usually limited to a short window scheduled outside business hours.",
+        'svc-telecom-faq-4-q': "Can remote employees use the same phone system?",
+        'svc-telecom-faq-4-a': "Yes. With desktop and mobile apps they can make and answer calls on their own extensions.",
+        'svc-management-for-title': "Who Is It For?",
+        'svc-management-for-1': "Growing companies where the founder still has to be involved in every decision",
+        'svc-management-for-2': "Family businesses whose processes depend on individuals and that want to institutionalise",
+        'svc-management-for-3': "Businesses with gaps between sales, operations and support teams",
+        'svc-management-for-4': "Managers who struggle to tie technology investments to business outcomes",
+        'svc-management-offer-title': "What We Offer",
+        'svc-management-offer-1': "Organisational structure, roles and responsibilities",
+        'svc-management-offer-2': "Process mapping and simplification",
+        'svc-management-offer-3': "Performance indicators and reporting",
+        'svc-management-offer-4': "Fitting CRM, project management and communication tools to your processes",
+        'svc-management-offer-5': "Change management and team alignment",
+        'svc-management-process-title': "How We Work",
+        'svc-management-process-1': "<strong>Introductory call:</strong> We talk about your goals and the issues that challenge you most.",
+        'svc-management-process-2': "<strong>Current state analysis:</strong> Through interviews, process observation and data we build the full picture.",
+        'svc-management-process-3': "<strong>Action plan:</strong> We prioritise quick wins and long-term steps.",
+        'svc-management-process-4': "<strong>Implementation support:</strong> We support the rollout of the plan with regular reviews.",
+        'svc-management-faq-title': "Frequently Asked Questions",
+        'svc-management-faq-1-q': "Do you make the decisions?",
+        'svc-management-faq-1-a': "No. We prepare the plan together with you and support your team during implementation; the decisions always remain yours.",
+        'svc-management-faq-2-q': "Where should we start?",
+        'svc-management-faq-2-a': "Starting with the one or two processes that waste the most time and resources usually gives the fastest results. We identify them together in the first conversation.",
 
         // Nolto Page
         'nolto-title': 'Nolto: A Venture Born of Passion',
@@ -422,7 +558,7 @@ function initMobileMenu() {
         const isActive = sidebar.classList.toggle('mobile-active');
         toggleBtn.setAttribute('aria-expanded', isActive);
 
-        const icon = toggleBtn.querySelector('i');
+        const icon = toggleBtn.querySelector('[data-lucide]');
         if (icon) {
             icon.setAttribute('data-lucide', isActive ? 'x' : 'menu');
             lucide.createIcons();
@@ -438,7 +574,7 @@ function initMobileMenu() {
             sidebar.classList.remove('mobile-active');
             toggleBtn.setAttribute('aria-expanded', 'false');
 
-            const icon = toggleBtn.querySelector('i');
+            const icon = toggleBtn.querySelector('[data-lucide]');
             if (icon) {
                 icon.setAttribute('data-lucide', 'menu');
                 lucide.createIcons();
@@ -451,7 +587,7 @@ function initMobileMenu() {
         link.addEventListener('click', () => {
             sidebar.classList.remove('mobile-active');
             toggleBtn.setAttribute('aria-expanded', 'false');
-            const icon = toggleBtn.querySelector('i');
+            const icon = toggleBtn.querySelector('[data-lucide]');
             if (icon) {
                 icon.setAttribute('data-lucide', 'menu');
                 lucide.createIcons();
@@ -467,8 +603,11 @@ document.addEventListener('DOMContentLoaded', () => {
     setSidebarActive();
     initMobileMenu();
     initAnimations();
-    initParticles();
-    initTilt();
+    // Hareket hassasiyeti acik olanlarda arka plan animasyonu ve 3D egim calismaz
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        initParticles();
+        initTilt();
+    }
 });
 
 // --- 3D Tilt Animation ---

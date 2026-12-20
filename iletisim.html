@@ -32,7 +32,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
@@ -42,9 +43,9 @@
 
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.5">
+    <link rel="stylesheet" href="style.css?v=1.7">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js" defer></script>
+    <script src="icons.js?v=1" defer></script>
 
     <style>
         .contact-grid {
@@ -320,7 +321,7 @@
         </main>
     </div>
 
-    <script src="main.js?v=1.2" defer></script>
+    <script src="main.js?v=1.4" defer></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>

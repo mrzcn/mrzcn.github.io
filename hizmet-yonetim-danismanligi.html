@@ -31,7 +31,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
@@ -41,9 +42,9 @@
 
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.5">
+    <link rel="stylesheet" href="style.css?v=1.7">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js" defer></script>
+    <script src="icons.js?v=1" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -64,6 +65,27 @@
             "@type": "Country",
             "name": "Türkiye"
           }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Kararları siz mi alıyorsunuz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Hayır. Planı sizinle birlikte hazırlıyoruz, uygulamada ekibinize eşlik ediyoruz; kararlar her zaman sizde kalıyor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Nereden başlamalıyız?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Genellikle en çok zaman ve kaynak kaybettiren bir iki süreçten başlamak en hızlı sonucu veriyor. İlk görüşmede bunları birlikte belirliyoruz."
+              }
+            }
+          ]
         }
       ]
     }
@@ -167,11 +189,42 @@
                 <div class="card-content" style="line-height: 1.8;">
                     <p data-i18n="service-management-detail-desc">Büyüme sancıları çeken veya verimliliğini artırmak isteyen işletmelere dışarıdan bir göz değil, içeriden bir ortak gibi yaklaşıyoruz. Organizasyonel körlüğü ortadan kaldırarak iş süreçlerinizi yalınlaştırıyor, karar alma mekanizmalarınızı veri odaklı hale getiriyoruz. Kurumsallaşma adımları, performans yönetimi ve dijital kültürün şirketinize adaptasyonu konularında, teorik değil, sahada test edilmiş pratik çözümler sunuyoruz.</p>
                 </div>
+
+                <div class="service-detail">
+                    <h2 data-i18n="svc-management-for-title">Kimler İçin?</h2>
+                    <ul>
+                        <li data-i18n="svc-management-for-1">Kurucusu her karara dahil olmak zorunda kalan, büyüyen şirketler</li>
+                        <li data-i18n="svc-management-for-2">Süreçleri kişilere bağlı kalmış, kurumsallaşmak isteyen aile şirketleri</li>
+                        <li data-i18n="svc-management-for-3">Satış, operasyon ve destek ekipleri arasında kopukluk yaşayan işletmeler</li>
+                        <li data-i18n="svc-management-for-4">Teknoloji yatırımlarını iş sonuçlarına bağlamakta zorlanan yöneticiler</li>
+                    </ul>
+                    <h2 data-i18n="svc-management-offer-title">Neler Sunuyoruz?</h2>
+                    <ul>
+                        <li data-i18n="svc-management-offer-1">Organizasyon yapısı, rol ve yetki tanımları</li>
+                        <li data-i18n="svc-management-offer-2">Süreç haritalama ve sadeleştirme</li>
+                        <li data-i18n="svc-management-offer-3">Performans göstergeleri ve raporlama düzeni</li>
+                        <li data-i18n="svc-management-offer-4">CRM, proje yönetimi ve iletişim araçlarının süreçlere uyarlanması</li>
+                        <li data-i18n="svc-management-offer-5">Değişim yönetimi ve ekip uyumu</li>
+                    </ul>
+                    <h2 data-i18n="svc-management-process-title">Nasıl Çalışıyoruz?</h2>
+                    <ol class="service-steps">
+                        <li data-i18n="svc-management-process-1"><strong>Tanışma görüşmesi:</strong> Hedeflerinizi ve sizi en çok zorlayan konuları konuşuyoruz.</li>
+                        <li data-i18n="svc-management-process-2"><strong>Mevcut durum analizi:</strong> Görüşmeler, süreç gözlemi ve verilerle resmin tamamını çıkarıyoruz.</li>
+                        <li data-i18n="svc-management-process-3"><strong>Eylem planı:</strong> Hızlı kazanımları ve uzun vadeli adımları önceliklendiriyoruz.</li>
+                        <li data-i18n="svc-management-process-4"><strong>Uygulama eşliği:</strong> Düzenli gözden geçirmelerle planın hayata geçmesine eşlik ediyoruz.</li>
+                    </ol>
+                    <h2 data-i18n="svc-management-faq-title">Sık Sorulan Sorular</h2>
+                    <h3 data-i18n="svc-management-faq-1-q">Kararları siz mi alıyorsunuz?</h3>
+                    <p data-i18n="svc-management-faq-1-a">Hayır. Planı sizinle birlikte hazırlıyoruz, uygulamada ekibinize eşlik ediyoruz; kararlar her zaman sizde kalıyor.</p>
+                    <h3 data-i18n="svc-management-faq-2-q">Nereden başlamalıyız?</h3>
+                    <p data-i18n="svc-management-faq-2-a">Genellikle en çok zaman ve kaynak kaybettiren bir iki süreçten başlamak en hızlı sonucu veriyor. İlk görüşmede bunları birlikte belirliyoruz.</p>
+                    <p class="service-cta" data-i18n="svc-cta">Bu konuda konuşmak isterseniz <a href="iletisim.html">İletişim</a> sayfasından bana ulaşabilirsiniz.</p>
+                </div>
             </div>
         </main>
     </div>
 
-    <script src="main.js?v=1.2" defer></script>
+    <script src="main.js?v=1.4" defer></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>

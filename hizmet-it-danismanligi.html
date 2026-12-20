@@ -31,7 +31,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
@@ -41,9 +42,9 @@
 
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.5">
+    <link rel="stylesheet" href="style.css?v=1.7">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js" defer></script>
+    <script src="icons.js?v=1" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -64,6 +65,27 @@
             "@type": "Country",
             "name": "Türkiye"
           }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Altyapı denetiminde neler inceleniyor?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ağ yapısı, sunucular, lisanslar, yedekleme düzeni ve kullanıcı erişim yetkileri inceleniyor. Sonunda riskleri önem sırasına göre gösteren bir rapor ortaya çıkıyor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Bulut geçişi her şirket için doğru mu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Her zaman değil. Uygulamaların yapısı, internet altyapısı, maliyet ve veri saklama gereksinimleri birlikte değerlendirildiğinde bazı sistemler için hibrit bir yapı daha uygun olabiliyor."
+              }
+            }
+          ]
         }
       ]
     }
@@ -173,11 +195,42 @@
                         Karmaşık dijital dönüşüm süreçlerinde pusulanız oluyoruz.
                     </p>
                 </div>
+
+                <div class="service-detail">
+                    <h2 data-i18n="svc-it-for-title">Kimler İçin?</h2>
+                    <ul>
+                        <li data-i18n="svc-it-for-1">BT ekibi olmayan ya da tek kişilik BT ekibiyle büyümeye çalışan KOBİ'ler</li>
+                        <li data-i18n="svc-it-for-2">Altyapısı yıllar içinde parça parça büyümüş ve belgelenmemiş şirketler</li>
+                        <li data-i18n="svc-it-for-3">Bulut, yedekleme veya güvenlik yatırımından önce bağımsız bir ikinci görüş isteyen yöneticiler</li>
+                        <li data-i18n="svc-it-for-4">Ofis taşıma, yeni şube açma ya da birleşme sürecindeki işletmeler</li>
+                    </ul>
+                    <h2 data-i18n="svc-it-offer-title">Neler Sunuyoruz?</h2>
+                    <ul>
+                        <li data-i18n="svc-it-offer-1">Altyapı denetimi: ağ, sunucu, lisans, yedekleme ve erişim yetkileri</li>
+                        <li data-i18n="svc-it-offer-2">Siber güvenlik temel kontrolleri ve çalışan farkındalığı</li>
+                        <li data-i18n="svc-it-offer-3">Yedekleme ve felaket kurtarma planı</li>
+                        <li data-i18n="svc-it-offer-4">Bulut ve hibrit geçiş planlaması</li>
+                        <li data-i18n="svc-it-offer-5">Tedarikçi ve teklif değerlendirmesi</li>
+                    </ul>
+                    <h2 data-i18n="svc-it-process-title">Nasıl Çalışıyoruz?</h2>
+                    <ol class="service-steps">
+                        <li data-i18n="svc-it-process-1"><strong>Tanışma görüşmesi:</strong> İhtiyacınızı ve önceliklerinizi dinliyoruz.</li>
+                        <li data-i18n="svc-it-process-2"><strong>Analiz:</strong> Mevcut altyapıyı yerinde ya da uzaktan inceliyor, riskleri listeliyoruz.</li>
+                        <li data-i18n="svc-it-process-3"><strong>Yol haritası:</strong> Önceliklendirilmiş, bütçesi ve takvimi belli bir plan sunuyoruz.</li>
+                        <li data-i18n="svc-it-process-4"><strong>Uygulama ve takip:</strong> Kurulumu yönetiyor ya da ekibinize eşlik ediyor, sonuçları birlikte ölçüyoruz.</li>
+                    </ol>
+                    <h2 data-i18n="svc-it-faq-title">Sık Sorulan Sorular</h2>
+                    <h3 data-i18n="svc-it-faq-1-q">Altyapı denetiminde neler inceleniyor?</h3>
+                    <p data-i18n="svc-it-faq-1-a">Ağ yapısı, sunucular, lisanslar, yedekleme düzeni ve kullanıcı erişim yetkileri inceleniyor. Sonunda riskleri önem sırasına göre gösteren bir rapor ortaya çıkıyor.</p>
+                    <h3 data-i18n="svc-it-faq-2-q">Bulut geçişi her şirket için doğru mu?</h3>
+                    <p data-i18n="svc-it-faq-2-a">Her zaman değil. Uygulamaların yapısı, internet altyapısı, maliyet ve veri saklama gereksinimleri birlikte değerlendirildiğinde bazı sistemler için hibrit bir yapı daha uygun olabiliyor.</p>
+                    <p class="service-cta" data-i18n="svc-cta">Bu konuda konuşmak isterseniz <a href="iletisim.html">İletişim</a> sayfasından bana ulaşabilirsiniz.</p>
+                </div>
             </div>
         </main>
     </div>
 
-    <script src="main.js?v=1.2" defer></script>
+    <script src="main.js?v=1.4" defer></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>

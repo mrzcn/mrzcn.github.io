@@ -31,7 +31,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 
     <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
@@ -41,9 +42,9 @@
 
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=1.5">
+    <link rel="stylesheet" href="style.css?v=1.7">
     <!-- Lucide Icons -->
-    <script src="lucide.min.js" defer></script>
+    <script src="icons.js?v=1" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -64,6 +65,43 @@
             "@type": "Country",
             "name": "Türkiye"
           }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Mevcut telefon numaralarımızı koruyabilir miyiz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet. Numara taşıma ile mevcut numaralar genellikle korunuyor. Süreç operatörünüze göre planlanıyor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Bulut santral mı, şirket içi IP santral mı?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ekip büyüklüğü, şube sayısı, internet altyapısı ve kayıtların nerede saklanması gerektiği belirleyici oluyor. İki seçeneğin karşılaştırmasını analiz aşamasında sunuyoruz."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Geçiş sırasında telefonlar kesilir mi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Planlı bir geçişte kesinti genellikle mesai dışına alınan kısa bir zaman aralığıyla sınırlı kalıyor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Uzaktan çalışanlar aynı santrali kullanabilir mi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet. Bilgisayar ve cep telefonu uygulamalarıyla kendi dahili numaralarından arama yapıp çağrı karşılayabiliyorlar."
+              }
+            }
+          ]
         }
       ]
     }
@@ -173,11 +211,46 @@
                         esneklik sağlayan altyapılarla rekabet gücünüzü artırıyoruz.
                     </p>
                 </div>
+
+                <div class="service-detail">
+                    <h2 data-i18n="svc-telecom-for-title">Kimler İçin?</h2>
+                    <ul>
+                        <li data-i18n="svc-telecom-for-1">Eski santralini IP tabanlı bir sisteme taşımak isteyen şirketler</li>
+                        <li data-i18n="svc-telecom-for-2">Birden fazla şubeyi ve uzaktan çalışan ekipleri tek bir santralde toplamak isteyenler</li>
+                        <li data-i18n="svc-telecom-for-3">Çağrı merkezi kuracak ya da mevcut çağrı merkezini büyütecek işletmeler</li>
+                        <li data-i18n="svc-telecom-for-4">Toplantı odalarını hibrit çalışmaya uygun hale getirmek isteyenler</li>
+                    </ul>
+                    <h2 data-i18n="svc-telecom-offer-title">Neler Sunuyoruz?</h2>
+                    <ul>
+                        <li data-i18n="svc-telecom-offer-1">IP santral ve bulut santral seçimi, kurulum planı</li>
+                        <li data-i18n="svc-telecom-offer-2">SIP hattı ve numara taşıma süreçleri</li>
+                        <li data-i18n="svc-telecom-offer-3">Çağrı merkezi kurgusu: karşılama menüsü, sıra yönetimi, kayıt, raporlama ve CRM entegrasyonu</li>
+                        <li data-i18n="svc-telecom-offer-4">Logitech, Yealink, Poly gibi üreticilerin çözümleriyle video konferans ve toplantı odası tasarımı</li>
+                        <li data-i18n="svc-telecom-offer-5">Ses kalitesi için ağ hazırlığı kontrolleri</li>
+                    </ul>
+                    <h2 data-i18n="svc-telecom-process-title">Nasıl Çalışıyoruz?</h2>
+                    <ol class="service-steps">
+                        <li data-i18n="svc-telecom-process-1"><strong>Keşif:</strong> Mevcut hatlarınızı, dahili sayınızı ve çağrı hacminizi çıkarıyoruz.</li>
+                        <li data-i18n="svc-telecom-process-2"><strong>Tasarım:</strong> Santral mimarisini, hat ve cihaz listesini hazırlıyoruz.</li>
+                        <li data-i18n="svc-telecom-process-3"><strong>Geçiş planı:</strong> Numara taşıma takvimini ve kullanıcı eğitimini planlıyor, kesintiyi en aza indiriyoruz.</li>
+                        <li data-i18n="svc-telecom-process-4"><strong>Devreye alma ve destek:</strong> Sistemi devreye alıyor, ilk haftalarda ince ayarları birlikte yapıyoruz.</li>
+                    </ol>
+                    <h2 data-i18n="svc-telecom-faq-title">Sık Sorulan Sorular</h2>
+                    <h3 data-i18n="svc-telecom-faq-1-q">Mevcut telefon numaralarımızı koruyabilir miyiz?</h3>
+                    <p data-i18n="svc-telecom-faq-1-a">Evet. Numara taşıma ile mevcut numaralar genellikle korunuyor. Süreç operatörünüze göre planlanıyor.</p>
+                    <h3 data-i18n="svc-telecom-faq-2-q">Bulut santral mı, şirket içi IP santral mı?</h3>
+                    <p data-i18n="svc-telecom-faq-2-a">Ekip büyüklüğü, şube sayısı, internet altyapısı ve kayıtların nerede saklanması gerektiği belirleyici oluyor. İki seçeneğin karşılaştırmasını analiz aşamasında sunuyoruz.</p>
+                    <h3 data-i18n="svc-telecom-faq-3-q">Geçiş sırasında telefonlar kesilir mi?</h3>
+                    <p data-i18n="svc-telecom-faq-3-a">Planlı bir geçişte kesinti genellikle mesai dışına alınan kısa bir zaman aralığıyla sınırlı kalıyor.</p>
+                    <h3 data-i18n="svc-telecom-faq-4-q">Uzaktan çalışanlar aynı santrali kullanabilir mi?</h3>
+                    <p data-i18n="svc-telecom-faq-4-a">Evet. Bilgisayar ve cep telefonu uygulamalarıyla kendi dahili numaralarından arama yapıp çağrı karşılayabiliyorlar.</p>
+                    <p class="service-cta" data-i18n="svc-cta">Bu konuda konuşmak isterseniz <a href="iletisim.html">İletişim</a> sayfasından bana ulaşabilirsiniz.</p>
+                </div>
             </div>
         </main>
     </div>
 
-    <script src="main.js?v=1.2" defer></script>
+    <script src="main.js?v=1.4" defer></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => lucide.createIcons());
     </script>
