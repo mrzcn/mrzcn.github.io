@@ -468,6 +468,14 @@ a:hover {
     width: 100%;
     min-height: auto;
   }
+
+  /* Mobil/tablet: icerik ayri bir kutuda degil, sayfayla birlikte kaysin */
+  .content-wrapper,
+  .about-page {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
 }
 
 @media (max-width: 768px) {
@@ -640,4 +648,80 @@ a:hover {
   background: rgba(37, 99, 235, 0.1);
   color: var(--primary-color);
   border-radius: 12px;
+}
+/* === Hareket hassasiyeti === */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body,
+  .main-content {
+    opacity: 1;
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* === Hizmet Detay Bolumleri === */
+.service-detail {
+  margin-top: var(--spacing-lg);
+  line-height: 1.8;
+  color: var(--text-medium);
+}
+
+.service-detail h2 {
+  font-size: 1.25rem;
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-detail h3 {
+  font-size: 1rem;
+  margin-top: var(--spacing-md);
+  margin-bottom: 0.25rem;
+}
+
+.service-detail p,
+.service-detail li {
+  color: var(--text-medium);
+}
+
+.service-detail ul,
+.service-detail ol {
+  padding-left: 1.25rem;
+}
+
+.service-detail ul {
+  list-style: disc;
+}
+
+.service-detail ol {
+  list-style: decimal;
+}
+
+.service-detail li {
+  margin-bottom: 0.35rem;
+}
+
+.service-detail li::marker {
+  color: var(--primary-color);
+}
+
+.service-detail strong {
+  color: var(--text-dark);
+}
+
+.service-cta {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  border-left: 3px solid var(--primary-color);
+  background: var(--bg-gray);
+  border-radius: 0.5rem;
 }
